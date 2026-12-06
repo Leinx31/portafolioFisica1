@@ -1,4 +1,4 @@
-# Portafolio Física I — Completo (13 Simulaciones Únicas + Ficha ¿Qué aprendí?)
+# Portafolio Física I 
 
 Aplicación web desarrollada en **React + Vite + Tailwind CSS + KaTeX** que consolida los 13 temas obligatorios del curso de Física I aplicados a Ingeniería del Software, más una ficha independiente de cierre personal.
 
@@ -17,13 +17,7 @@ Aplicación web desarrollada en **React + Vite + Tailwind CSS + KaTeX** que cons
    - Tema 11: Péndulo simple comparando aproximación lineal frente a solución exacta no lineal.
    - Tema 12: Superposición de dos ondas mecánicas (interferencia / batimiento).
    - Tema 13: Tubo de Venturi con flujo de partículas acelerando en la garganta (Bernoulli).
-2. **Ficha separada "¿Qué aprendí?" y archivo dedicado para editarla:**
-   - Aparece como una ficha independiente en el menú lateral (`CIERRE · ¿QUÉ APRENDÍ?`).
-   - Todo su contenido editable está aislado en **`src/data/queAprendi.js`**.
-
-## Cómo editar la sección "¿Qué aprendí?"
-Abre **`src/data/queAprendi.js`** y edita los campos `titulo` y `contenido` dentro de `QUE_APRENDI_ITEMS`.
-
+     
 ## Ejecución local
 ```bash
 npm install
